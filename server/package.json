@@ -1,0 +1,24 @@
+{
+  "name": "university-rag-server",
+  "version": "1.0.0",
+  "description": "Backend for the University RAG Management System",
+  "type": "commonjs",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "cors": "^2.8.5",
+    "csv-parse": "^5.5.6",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "mammoth": "^1.8.0",
+    "multer": "^1.4.5-lts.1",
+    "nodemailer": "^10.6.3",
+    "pdf-parse": "^1.1.1",
+    "pg": "^8.12.0"
+  }
+}

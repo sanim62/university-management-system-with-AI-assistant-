@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#080c14" />
+    <meta name="color-scheme" content="dark" />
+    <title>KUET</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Sora:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Source+Serif+4:wght@700&display=swap" rel="stylesheet" />
+    <style>html,body{background:#080c14;margin:0}.boot{min-height:100vh;display:grid;place-content:center;justify-items:center;gap:18px;color:#9bbcff;font:700 30px Georgia,serif;letter-spacing:.05em}.boot-ring{width:48px;height:48px;border-radius:50%;border:4px solid rgba(155,188,255,.2);border-top-color:#9bbcff;animation:bootspin .9s linear infinite}@keyframes bootspin{to{transform:rotate(360deg)}}</style>
+    <script>try{var t=JSON.parse(localStorage.getItem("kuetTheme")||"{}"),r=document.documentElement;if(t.accent&&t.accent!=="sapphire")r.setAttribute("data-accent",t.accent);if(t.font&&t.font!=="jakarta")r.setAttribute("data-font",t.font)}catch(e){}</script>
+  </head>
+  <body>
+    <div id="root"><div class="boot" role="status" aria-label="Loading"><div class="boot-ring"></div><div>KUET</div></div></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
